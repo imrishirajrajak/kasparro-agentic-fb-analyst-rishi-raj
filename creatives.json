@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "generated_by": "assistant",
+    "dataset": "synthetic_fb_ads_undergarments.csv",
+    "notes": "Creative recommendations are grounded on most common keywords from existing creative_message text."
+  },
+  "recommendations": [
+    {
+      "campaign": "WOMEN SEAMLESS EVERYDAY",
+      "headlines": [
+        "Discover Bras That Feels Like a Second Skin",
+        "Bras Comfort \u2014 Wire Design",
+        "Summer\u2011Ready Bras \u2014 Sweat\u2011Wicking & Breathable"
+      ],
+      "messages": [
+        "Bras Wire Free Boyshorts Soft Panties engineered for comfort and movement \u2014 breathable fabric, zero\u2011ride design, and long\u2011lasting fit.",
+        "Upgrade your essentials with bras that keep you dry and confident \u2014 perfect for workouts and daily wear.",
+        "Try risk\u2011free for 30 days \u2014 experience the soft feel of bras with free exchanges."
+      ],
+      "ctas": [
+        "Shop Now",
+        "Try Risk\u2011Free",
+        "Get 20% Off Today"
+      ],
+      "rationale": "Keywords extracted from existing creatives: bras, wire, free, boyshorts, soft, panties"
+    },
+    {
+      "campaign": "MEN COMFORTMAX LAUNCH",
+      "headlines": [
+        "Discover Briefs That Feels Like a Second Skin",
+        "Briefs Comfort \u2014 Seamless Design",
+        "Summer\u2011Ready Briefs \u2014 Sweat\u2011Wicking & Breathable"
+      ],
+      "messages": [
+        "Briefs Seamless Athletic Boxers Confidence Trunks engineered for comfort and movement \u2014 breathable fabric, zero\u2011ride design, and long\u2011lasting fit.",
+        "Upgrade your essentials with briefs that keep you dry and confident \u2014 perfect for workouts and daily wear.",
+        "Try risk\u2011free for 30 days \u2014 experience the soft feel of briefs with free exchanges."
+      ],
+      "ctas": [
+        "Shop Now",
+        "Try Risk\u2011Free",
+        "Get 20% Off Today"
+      ],
+      "rationale": "Keywords extracted from existing creatives: briefs, seamless, athletic, boxers, confidence, trunks"
+    },
+    {
+      "campaign": "WOMEN | STUDIO SPORTS",
+      "headlines": [
+        "Discover Bras That Feels Like a Second Skin",
+        "Bras Comfort \u2014 Panties Design",
+        "Summer\u2011Ready Bras \u2014 Sweat\u2011Wicking & Breathable"
+      ],
+      "messages": [
+        "Bras Panties Wire Free That Breathable engineered for comfort and movement \u2014 breathable fabric, zero\u2011ride design, and long\u2011lasting fit.",
+        "Upgrade your essentials with bras that keep you dry and confident \u2014 perfect for workouts and daily wear.",
+        "Try risk\u2011free for 30 days \u2014 experience the soft feel of bras with free exchanges."
+      ],
+      "ctas": [
+        "Shop Now",
+        "Try Risk\u2011Free",
+        "Get 20% Off Today"
+      ],
+      "rationale": "Keywords extracted from existing creatives: bras, panties, wire, free, that, breathable"
+    },
+    {
+      "campaign": "Women_|_Studio_Sports",
+      "headlines": [
+        "Discover Bras That Feels Like a Second Skin",
+        "Bras Comfort \u2014 Wire Design",
+        "Summer\u2011Ready Bras \u2014 Sweat\u2011Wicking & Breathable"
+      ],
+      "messages": [
+        "Bras Wire Free Seamless Back Confidence engineered for comfort and movement \u2014 breathable fabric, zero\u2011ride design, and long\u2011lasting fit.",
+        "Upgrade your essentials with bras that keep you dry and confident \u2014 perfect for workouts and daily wear.",
+        "Try risk\u2011free for 30 days \u2014 experience the soft feel of bras with free exchanges."
+      ],
+      "ctas": [
+        "Shop Now",
+        "Try Risk\u2011Free",
+        "Get 20% Off Today"
+      ],
+      "rationale": "Keywords extracted from existing creatives: bras, wire, free, seamless, back, confidence"
+    },
+    {
+      "campaign": "MEN_Signature_Soft",
+      "headlines": [
+        "Discover Briefs That Feels Like a Second Skin",
+        "Briefs Comfort \u2014 Boxers Design",
+        "Summer\u2011Ready Briefs \u2014 Sweat\u2011Wicking & Breathable"
+      ],
+      "messages": [
+        "Briefs Boxers Trunks Athletic Comfort Our engineered for comfort and movement \u2014 breathable fabric, zero\u2011ride design, and long\u2011lasting fit.",
+        "Upgrade your essentials with briefs that keep you dry and confident \u2014 perfect for workouts and daily wear.",
+        "Try risk\u2011free for 30 days \u2014 experience the soft feel of briefs with free exchanges."
+      ],
+      "ctas": [
+        "Shop Now",
+        "Try Risk\u2011Free",
+        "Get 20% Off Today"
+      ],
+      "rationale": "Keywords extracted from existing creatives: briefs, boxers, trunks, athletic, comfort, our"
+    }
+  ]
+}

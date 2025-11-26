@@ -1,0 +1,401 @@
+{
+  "metadata": {
+    "generated_by": "assistant",
+    "source_brief_file": "Kasparro_Agentic_FB_Analyst_Assignment.pdf",
+    "source_brief_citation": "\ue200filecite\ue202turn0file0\ue201",
+    "dataset": "synthetic_fb_ads_undergarments.csv",
+    "notes": "Hypotheses are data-driven using campaign-level and time-sliced metrics."
+  },
+  "campaign_insights": [
+    {
+      "campaign": "WOMEN SEAMLESS EVERYDAY",
+      "hypotheses": [
+        {
+          "hypothesis": "Audience fatigue \u2014 impressions high while CTR and ROAS decline in later period",
+          "confidence": "medium",
+          "evidence": {
+            "first7_impressions": 732774,
+            "last7_impressions": 901766,
+            "first7_ctr": 0.0088,
+            "last7_ctr": 0.0069,
+            "first7_roas": 24.13,
+            "last7_roas": 2.8533
+          },
+          "recommended_checks": [
+            "Check frequency by user (impressions per user) in the adset",
+            "Inspect audience overlap across adsets",
+            "Run A/B with fresh creative"
+          ]
+        },
+        {
+          "hypothesis": "Creative fatigue / mismatch \u2014 creative messaging stale or not highlighting top benefits (keywords: bras, wire, free, boyshorts, soft)",
+          "confidence": "medium",
+          "evidence": {
+            "top_keywords": [
+              "bras",
+              "wire",
+              "free",
+              "boyshorts",
+              "soft",
+              "panties",
+              "that",
+              "seamless"
+            ]
+          },
+          "recommended_checks": [
+            "Compare CTR by creative_type (Video vs Image vs UGC)",
+            "Test new CTAs and headline variations emphasizing top keywords"
+          ]
+        },
+        {
+          "hypothesis": "Budget reallocation causing inefficient delivery (spend vs ROAS negative correlation observed overall)",
+          "confidence": "medium",
+          "evidence": {
+            "note": "Dataset-wide correlation shows spend vs roas negative correlation (-0.39)."
+          },
+          "recommended_checks": [
+            "Check if spend increased disproportionally in last period",
+            "Throttle spend for underperforming adsets and reassign to high-ROAS segments"
+          ]
+        }
+      ],
+      "summary_stats": {
+        "campaign_name": "WOMEN SEAMLESS EVERYDAY",
+        "period_start": "2025-01-01",
+        "period_end": "2025-03-31",
+        "avg_ctr": 0.0083,
+        "avg_roas": 13.3278,
+        "total_spend": 22037.97,
+        "total_impressions": 14359473,
+        "first7_impr": 732774,
+        "last7_impr": 901766,
+        "first7_ctr": 0.0088,
+        "last7_ctr": 0.0069,
+        "first7_roas": 24.13,
+        "last7_roas": 2.8533,
+        "top_keywords": [
+          "bras",
+          "wire",
+          "free",
+          "boyshorts",
+          "soft",
+          "panties",
+          "that",
+          "seamless"
+        ]
+      }
+    },
+    {
+      "campaign": "MEN COMFORTMAX LAUNCH",
+      "hypotheses": [
+        {
+          "hypothesis": "Audience fatigue \u2014 impressions high while CTR and ROAS decline in later period",
+          "confidence": "high",
+          "evidence": {
+            "first7_impressions": 1918441,
+            "last7_impressions": 1125283,
+            "first7_ctr": 0.0168,
+            "last7_ctr": 0.0155,
+            "first7_roas": 35.912,
+            "last7_roas": 4.962
+          },
+          "recommended_checks": [
+            "Check frequency by user (impressions per user) in the adset",
+            "Inspect audience overlap across adsets",
+            "Run A/B with fresh creative"
+          ]
+        },
+        {
+          "hypothesis": "Creative fatigue / mismatch \u2014 creative messaging stale or not highlighting top benefits (keywords: briefs, seamless, athletic, boxers, confidence)",
+          "confidence": "medium",
+          "evidence": {
+            "top_keywords": [
+              "briefs",
+              "seamless",
+              "athletic",
+              "boxers",
+              "confidence",
+              "trunks",
+              "invisible",
+              "under"
+            ]
+          },
+          "recommended_checks": [
+            "Compare CTR by creative_type (Video vs Image vs UGC)",
+            "Test new CTAs and headline variations emphasizing top keywords"
+          ]
+        },
+        {
+          "hypothesis": "Budget reallocation causing inefficient delivery (spend vs ROAS negative correlation observed overall)",
+          "confidence": "medium",
+          "evidence": {
+            "note": "Dataset-wide correlation shows spend vs roas negative correlation (-0.39)."
+          },
+          "recommended_checks": [
+            "Check if spend increased disproportionally in last period",
+            "Throttle spend for underperforming adsets and reassign to high-ROAS segments"
+          ]
+        }
+      ],
+      "summary_stats": {
+        "campaign_name": "MEN COMFORTMAX LAUNCH",
+        "period_start": "2025-01-04",
+        "period_end": "2025-03-30",
+        "avg_ctr": 0.0163,
+        "avg_roas": 11.551,
+        "total_spend": 20409.76,
+        "total_impressions": 9916109,
+        "first7_impr": 1918441,
+        "last7_impr": 1125283,
+        "first7_ctr": 0.0168,
+        "last7_ctr": 0.0155,
+        "first7_roas": 35.912,
+        "last7_roas": 4.962,
+        "top_keywords": [
+          "briefs",
+          "seamless",
+          "athletic",
+          "boxers",
+          "confidence",
+          "trunks",
+          "invisible",
+          "under"
+        ]
+      }
+    },
+    {
+      "campaign": "WOMEN | STUDIO SPORTS",
+      "hypotheses": [
+        {
+          "hypothesis": "Audience fatigue \u2014 impressions high while CTR and ROAS decline in later period",
+          "confidence": "high",
+          "evidence": {
+            "first7_impressions": 1794189,
+            "last7_impressions": 1737012,
+            "first7_ctr": 0.0117,
+            "last7_ctr": 0.0107,
+            "first7_roas": 29.4617,
+            "last7_roas": 7.1338
+          },
+          "recommended_checks": [
+            "Check frequency by user (impressions per user) in the adset",
+            "Inspect audience overlap across adsets",
+            "Run A/B with fresh creative"
+          ]
+        },
+        {
+          "hypothesis": "Creative fatigue / mismatch \u2014 creative messaging stale or not highlighting top benefits (keywords: bras, panties, wire, free, that)",
+          "confidence": "medium",
+          "evidence": {
+            "top_keywords": [
+              "bras",
+              "panties",
+              "wire",
+              "free",
+              "that",
+              "breathable",
+              "boyshorts",
+              "comfort"
+            ]
+          },
+          "recommended_checks": [
+            "Compare CTR by creative_type (Video vs Image vs UGC)",
+            "Test new CTAs and headline variations emphasizing top keywords"
+          ]
+        },
+        {
+          "hypothesis": "Budget reallocation causing inefficient delivery (spend vs ROAS negative correlation observed overall)",
+          "confidence": "medium",
+          "evidence": {
+            "note": "Dataset-wide correlation shows spend vs roas negative correlation (-0.39)."
+          },
+          "recommended_checks": [
+            "Check if spend increased disproportionally in last period",
+            "Throttle spend for underperforming adsets and reassign to high-ROAS segments"
+          ]
+        }
+      ],
+      "summary_stats": {
+        "campaign_name": "WOMEN | STUDIO SPORTS",
+        "period_start": "2025-01-02",
+        "period_end": "2025-03-29",
+        "avg_ctr": 0.0112,
+        "avg_roas": 17.263,
+        "total_spend": 18710.55,
+        "total_impressions": 12018159,
+        "first7_impr": 1794189,
+        "last7_impr": 1737012,
+        "first7_ctr": 0.0117,
+        "last7_ctr": 0.0107,
+        "first7_roas": 29.4617,
+        "last7_roas": 7.1338,
+        "top_keywords": [
+          "bras",
+          "panties",
+          "wire",
+          "free",
+          "that",
+          "breathable",
+          "boyshorts",
+          "comfort"
+        ]
+      }
+    },
+    {
+      "campaign": "Women_|_Studio_Sports",
+      "hypotheses": [
+        {
+          "hypothesis": "Audience fatigue \u2014 impressions high while CTR and ROAS decline in later period",
+          "confidence": "high",
+          "evidence": {
+            "first7_impressions": 1560245,
+            "last7_impressions": 944078,
+            "first7_ctr": 0.0127,
+            "last7_ctr": 0.0093,
+            "first7_roas": 18.0717,
+            "last7_roas": 5.355
+          },
+          "recommended_checks": [
+            "Check frequency by user (impressions per user) in the adset",
+            "Inspect audience overlap across adsets",
+            "Run A/B with fresh creative"
+          ]
+        },
+        {
+          "hypothesis": "Creative fatigue / mismatch \u2014 creative messaging stale or not highlighting top benefits (keywords: bras, wire, free, seamless, back)",
+          "confidence": "medium",
+          "evidence": {
+            "top_keywords": [
+              "bras",
+              "wire",
+              "free",
+              "seamless",
+              "back",
+              "confidence",
+              "sports",
+              "our"
+            ]
+          },
+          "recommended_checks": [
+            "Compare CTR by creative_type (Video vs Image vs UGC)",
+            "Test new CTAs and headline variations emphasizing top keywords"
+          ]
+        },
+        {
+          "hypothesis": "Budget reallocation causing inefficient delivery (spend vs ROAS negative correlation observed overall)",
+          "confidence": "medium",
+          "evidence": {
+            "note": "Dataset-wide correlation shows spend vs roas negative correlation (-0.39)."
+          },
+          "recommended_checks": [
+            "Check if spend increased disproportionally in last period",
+            "Throttle spend for underperforming adsets and reassign to high-ROAS segments"
+          ]
+        }
+      ],
+      "summary_stats": {
+        "campaign_name": "Women_|_Studio_Sports",
+        "period_start": "2025-01-01",
+        "period_end": "2025-03-31",
+        "avg_ctr": 0.0109,
+        "avg_roas": 10.6548,
+        "total_spend": 32818.76,
+        "total_impressions": 16213654,
+        "first7_impr": 1560245,
+        "last7_impr": 944078,
+        "first7_ctr": 0.0127,
+        "last7_ctr": 0.0093,
+        "first7_roas": 18.0717,
+        "last7_roas": 5.355,
+        "top_keywords": [
+          "bras",
+          "wire",
+          "free",
+          "seamless",
+          "back",
+          "confidence",
+          "sports",
+          "our"
+        ]
+      }
+    },
+    {
+      "campaign": "MEN_Signature_Soft",
+      "hypotheses": [
+        {
+          "hypothesis": "Audience fatigue \u2014 impressions high while CTR and ROAS decline in later period",
+          "confidence": "high",
+          "evidence": {
+            "first7_impressions": 1632103,
+            "last7_impressions": 621317,
+            "first7_ctr": 0.0156,
+            "last7_ctr": 0.0108,
+            "first7_roas": 1.7967,
+            "last7_roas": 0.5433
+          },
+          "recommended_checks": [
+            "Check frequency by user (impressions per user) in the adset",
+            "Inspect audience overlap across adsets",
+            "Run A/B with fresh creative"
+          ]
+        },
+        {
+          "hypothesis": "Creative fatigue / mismatch \u2014 creative messaging stale or not highlighting top benefits (keywords: briefs, boxers, trunks, athletic, comfort)",
+          "confidence": "medium",
+          "evidence": {
+            "top_keywords": [
+              "briefs",
+              "boxers",
+              "trunks",
+              "athletic",
+              "comfort",
+              "our",
+              "inner",
+              "vests"
+            ]
+          },
+          "recommended_checks": [
+            "Compare CTR by creative_type (Video vs Image vs UGC)",
+            "Test new CTAs and headline variations emphasizing top keywords"
+          ]
+        },
+        {
+          "hypothesis": "Budget reallocation causing inefficient delivery (spend vs ROAS negative correlation observed overall)",
+          "confidence": "medium",
+          "evidence": {
+            "note": "Dataset-wide correlation shows spend vs roas negative correlation (-0.39)."
+          },
+          "recommended_checks": [
+            "Check if spend increased disproportionally in last period",
+            "Throttle spend for underperforming adsets and reassign to high-ROAS segments"
+          ]
+        }
+      ],
+      "summary_stats": {
+        "campaign_name": "MEN_Signature_Soft",
+        "period_start": "2025-01-01",
+        "period_end": "2025-03-26",
+        "avg_ctr": 0.0156,
+        "avg_roas": 2.1691,
+        "total_spend": 19002.31,
+        "total_impressions": 10015869,
+        "first7_impr": 1632103,
+        "last7_impr": 621317,
+        "first7_ctr": 0.0156,
+        "last7_ctr": 0.0108,
+        "first7_roas": 1.7967,
+        "last7_roas": 0.5433,
+        "top_keywords": [
+          "briefs",
+          "boxers",
+          "trunks",
+          "athletic",
+          "comfort",
+          "our",
+          "inner",
+          "vests"
+        ]
+      }
+    }
+  ]
+}
